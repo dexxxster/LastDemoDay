@@ -1,0 +1,1284 @@
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: calc(100vh - 180px);
+  display: flex;
+  align-items: center;
+  background-image: url('https://avatars.mds.yandex.net/get-altay/859900/2a00000186df47d3891fa86862ee587af7f3/L_height');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 80px 40px;
+  background-attachment: fixed;
+}
+
+.overplay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;  
+  height: 100%;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.title {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #ffffff;
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0 0 24px 0;
+  letter-spacing: -0.5px;
+  width: 500px;
+}
+
+.subtitle {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  color: #a0a0a0;
+  font-size: 18px;
+  line-height: 1.5;
+  margin: 0 0 40px 0;
+  max-width: 580px;
+}
+
+.btn {
+  display: inline-block;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background: linear-gradient(135deg, #fbb03b 0%, #ff8c00 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 16px 36px;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.5);
+  filter: brightness(1.05);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.catalog {
+  background-color: #000000;
+  padding: 100px 20px;
+  width: 100%;
+}
+
+.catalogHeader {
+  max-width: 1200px;
+  margin: 0 auto 60px auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.categoryLabel {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  max-width: 800px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.catalogTitle {
+  color: #ffffff;
+  font-size: 55px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+  line-height: 1.2;
+  max-width: 1000px;
+  margin-bottom: 20px;
+}
+
+.catalogSubtitle {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: #fbc112;
+  border-radius: 30px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(251, 193, 18, 0.2);
+}
+
+.cardImageContainer {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cardContent {
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.cardTitles {
+  color: #000000;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0 0 15px 0;
+  min-height: 52px;
+  text-align: center;
+}
+
+.cardDescription {
+  color: #333333;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin: 0 0 30px 0;
+  flex-grow: 1;
+}
+
+.cardBtn {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  padding: 10px 24px;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+}
+
+.cardBtn:hover {
+  background-color: #222222;
+}
+
+.aboutSection {
+  position: relative;
+  width: 100%;
+  padding: 100px 29px;
+  background-image: url('https://static.tildacdn.one/tild6166-3861-4638-a166-323364393135/TRENAJERY-V-TASHKENT.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  border-top: 4px solid #fbc112;
+  border-bottom: 4px solid #fbc112;
+}
+
+.aboutOverplay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1;
+}
+
+.aboutContent {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.aboutTitle {
+  color: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: clamp(24px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.aboutLead {
+  color: #e0e0e0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: clamp(16px, 1.8vw, 20px);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.aboutLead strong {
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.aboutText {
+  color: #a0a0a0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: clamp(14px, 1.5vw, 16px);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.popularSection {
+  background-color: #000000;
+  padding: 100px 20px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.popularHeader {
+  max-width: 1200px;
+  margin: 0 auto 60px auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.popularTitle {
+  color: #fbc112;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: clamp(22px, 3vw, 38px);
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.3;
+  margin: 0;
+  max-width: 900px;
+}
+
+.popularSubtitle {
+  color: #a0a0a0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: clamp(18px, 1.5vw, 20px);
+  line-height: 1.6;
+  margin: 0;
+  max-width: 800px;
+}
+
+.sliderControls {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.arrowBtn {
+  background: #1a1a1a;
+  border: 1px solid #333333;
+  color: #ffffff;
+  font-size: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all o.2s ease;
+}
+
+.arrowBtn:hover:not(.disabled) {
+  background: #fbc112;
+  color: #000000;
+  border-color: #fbc112;
+}
+
+.disabled {
+  opacity: 0.2;
+  cursor: not-allowed;
+}
+
+.sliderViewport {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px;
+  overflow: hidden;
+}
+
+.sliderTrack {
+  display: flex;
+  transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+  width: 100%;
+}
+
+.productCardSlide {
+  flex: 0 0 25%;
+  padding: 0 15px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.productImageWrapper {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.productImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.productInfo {
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.productTitle {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 12px 0;
+  line-height: 1.3;
+  min-height: 42px;
+}
+
+.productDescription {
+  color: #a0a0a0;
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 0 0 15px 0;
+  min-height: 110px;
+}
+
+.productPrice {
+  color: #fbc112;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.productBtn {
+  display: inline-block;
+  background: linear-gradient(135deg, #fbb03b 0%, #ff8c00 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 12px 35px;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.productBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.5);
+}
+
+.gymsSection {
+  background-color: #000000;
+  padding: 60px 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.gymsTitle {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+}
+
+.gymsSubtitle {
+  font-size: 20px;
+  color: #b0b0b0;
+  margin-bottom: 50px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.gymsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  min-width: 1200px;
+  margin: 0 auto;
+  justify-content: center;
+}
+
+.gymCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+  gap: 20px;
+}
+
+.gymImageLink {
+  flex-shrink: 0;
+  display: block;
+  width: 120px;
+  height: 120px;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2 s ease;
+}
+
+.gymImageLink:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.4);
+}
+
+.gymImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gymContent {
+  flex-grow: 1;
+  max-width: 260px;
+}
+
+.gymDescription {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #cccccc;
+  margin: 0;
+}
+
+.gymDescription strong {
+  color: #ffffff;
+  font-size: 1.05rem;
+  margin-right: 5px;
+}
+
+.businessSection {
+  background-color: #000000;
+  padding: 60px 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 153, 0, 0) 0%, rgba(255, 153, 0, 1) 50%, rgba(255, 153, 0, 0) 100%);
+  margin-bottom: 40px;
+}
+
+.businessTitle {
+  font-size: 45px;
+  font-weight: 700;
+  color: #ff9900;
+  margin-bottom: 40px;
+}
+
+.businessSubtitle {
+  font-size: 20px;
+  columns: #cccccc;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.businessGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  grid-auto-rows: 200px;
+}
+
+.businessCard {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+}
+
+.cardGrid1 {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.cardGrid2 {
+  grid-column: span 1;
+  grid-row: span 2;
+}
+
+.cardGrid3 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.cardGrid4 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.cardGrid5 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.cardGrid6 {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.imageWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.businessCard:hover .cardImage {
+  transform: scale(1.08);
+}
+
+.cardOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.1) 60%);
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.cardTitled {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-align: left;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.youtubeSection {
+  background-color: #000000;
+  padding: 50px 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.youtubeTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff9900;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.youtubeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  min-width: 1100px;
+  margin: 0 auto;
+}
+
+.videoCard {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10x 25px rgba(0, 0, 0, 0.6);
+}
+
+.videoIframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.gallerySection {
+  background-color: #000000;
+  padding: 60px 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.galleryTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ff9900;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 40px;
+}
+
+.gallerySliderWrapper {
+  position: relative;
+  max-width: 850px;
+  margin: 0 auto 30px auto;
+  padding: 0 130px;
+  box-sizing: border-box;
+}
+
+.mainImageFrame {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #111;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.mainImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.galleryArrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #ffffff;
+  color: #000000;
+  border: none;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 5;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.galleryArrow:hover {
+  background-color: #ff9900;
+  color: #ffffff;
+  transform: translateY(-50%);
+}
+
+.galleryPrev {
+  left: 30px;
+}
+
+.galleryNext {
+  right: 30px;
+}
+
+.thumbnailsList {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  min-width: 700px;
+  margin: 0 auto;
+  padding-top: 15px;
+}
+
+.thumbnailItem {
+  width: 90px;
+  aspect-ratio: 16 / 10;
+  border-radius: 6px;
+  overflow: hidden;
+  cursor: pointer;
+  opacity: 0.4;
+  border: 2px solid transparent;
+  transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.3s ease, border-color 0.3s ease;
+}
+
+.thumbnailItem:hover {
+  opacity: 0.7;
+}
+
+.thumbnailImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.activeThumbnail {
+  opacity: 1;
+  transform: translateY(-10px);
+  border-color: #ff9900;
+  box-shadow: 0 6px 12px rgba(255, 153, 0, 0.3);
+}
+
+.benefitsSection {
+  background-color: #000000;
+  padding: 80px 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.benefitsHeader {
+  min-width: 900px;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.benefitsTitle {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.benefitsSubtitle {
+  font-size: 1.6rem;
+  color: #a0a0a0;
+  line-height: 1.6;
+  font-weight: 400;
+  width: 930px;
+  margin: 0 auto;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.benefitCard {
+  background-color: #ffb700;
+  color: #000000;
+  padding: 40px 30px;
+  border-radius: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.benefitCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(255, 183, 0, 0.2);
+}
+
+.cardNumber {
+  background-color: #000000;
+  color: #ffffff;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-style: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.cardTitle {
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 20px;
+  min-height: 54px;
+  color: #000000;
+}
+
+.cardText {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  font-weight: 500;
+  opacity: 0.9;
+  width: 260px;
+}
+
+.seoTextSection {
+  background-color: #000000;
+  padding: 60px 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.seoContainer {
+  min-width: 950px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.seoTitle {
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 35px;
+  letter-spacing: 0.5px;
+}
+
+.seoDescription {
+  font-size: 25px;
+  line-height: 1.7;
+  color: #e0e0e0;
+  font-weight: 300;
+  max-width: 930px;
+  margin: 0 auto;
+}
+
+.seoContent {
+  max-width: 995px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.seoContent p {
+  font-size: 25px;
+  line-height: 1.7;
+  color: #e0e0e0;
+  font-weight: 300;
+  margin: 0;
+  text-align: center;
+}
+
+.seoContent strong {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.orangeText {
+  color: #ffb700;
+  font-weight: 500;
+}
+
+.redText {
+  color: #b55a43;
+  font-weight: 500;
+}
+
+.productionSection {
+  background-color: #000000;
+  padding: 60px 20px 120px 20px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.productionContainer {
+  max-width: 950px;
+  width: 100%;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.productionTitle {
+  font-size: 2.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.productionSubtitle {
+  color: #ffb700;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 35px;
+}
+
+.productionContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.productionContent p {
+  font-size: 20px;
+  line-height: 1.7;
+  color: #b0b0b0;
+  font-weight: 300;
+  margin: 0;
+}
+
+.productionSubheading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 15px 0 5px 0;
+  text-transform: none;
+}
+
+
+@media (max-width: 768px) {
+  .hero,
+  .aboutSection {
+    background-attachment: scroll !important;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 70px 20px;
+  }
+
+  .title {
+    font-size: 38px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    max-width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .catalog {
+    padding: 60px 15px;
+  }
+
+  .catalogTitle {
+    font-size: 36px;
+  }
+
+  .catalogSubtitle {
+    font-size: 20px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0;
+  }
+
+  .cardImageContainer {
+    height: 260px;
+  }
+
+  .popularSection {
+    padding: 60px 15px;
+  }
+
+  .productCardSlide {
+    flex: 0 0 50%;
+  }
+
+  .productDescription {
+    min-height: auto;
+    margin-bottom: 20px;
+  }
+
+  .gymsSection {
+    padding: 50px 15px;
+  }
+
+  .gymsTitle {
+    font-size: 32px;
+  }
+
+  .gymsSubtitle {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .gymsGrid {
+    min-width: 100% !important;
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .gymCard {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .businessTitle {
+    font-size: 32px;
+  }
+
+  .businessSubtitle {
+    font-size: 16px;
+    color: #cccccc;
+  }
+
+  .businessGrid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 160px;
+  }
+
+  .cardGrid1,
+  .cardGrid2,
+  .cardGrid3,
+  .cardGrid4,
+  .cardGrid5,
+  .cardGrid6 {
+    grid-column: span 1 !important;
+    grid-row: span 1 !important;
+  }
+
+  .youtubeGrid {
+    min-width: 100% !important;
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .videoCard {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+  }
+
+  .gallerySliderWrapper {
+    padding: 0 50px;
+  }
+
+  .galleryArrow {
+    width: 40px;
+    height: 40px;
+    font-size: 1.3rem;
+  }
+
+  .galleryPrev {
+    left: 5px;
+  }
+
+  .galleryNext {
+    right: 5px;
+  }
+
+  .thumbnailsList {
+    min-width: 100% !important;
+    width: 100%;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding: 15px 5px;
+    scrollbar-width: none;
+  }
+
+  .thumbnailsList::-webkit-scrollbar {
+    display: none;
+  }
+
+  .thumbnailItem {
+    flex-shrink: 0;
+    width: 75px;
+  }
+
+  .benefitsSection {
+    padding: 60px 15px;
+  }
+
+  .benefitsHeader {
+    min-width: 100% !important;
+    width: 100%;
+  }
+
+  .benefitsTitle {
+    font-size: 26px;
+  }
+
+  .benefitsSubtitle {
+    font-size: 15px;
+    width: 100%;
+  }
+
+  .benefitsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .benefitCard {
+    width: 100%;
+    padding: 30px 20px;
+  }
+
+  .cardTitle {
+    min-height: auto;
+  }
+
+  .cardText {
+    width: 100%;
+  }
+
+  .seoContainer {
+    min-width: 100% !important;
+    width: 100%;
+  }
+
+  .seoTitle {
+    font-size: 26px;
+  }
+
+  .seoDescription,
+  .seoContent p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .productionTitle {
+    font-size: 24px;
+  }
+
+  .productionSubtitle {
+    font-size: 1.2rem;
+  }
+
+  .productionContent p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 28px;
+  }
+
+  .btn,
+  .cardBtn,
+  .productBtn {
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .cardImageContainer {
+    height: 220px;
+  }
+
+  .productCardSlide {
+    flex: 0 0 100%;
+  }
+
+  .productImageWrapper {
+    height: 210px;
+  }
+
+  .gymCard {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .gymContent {
+    max-width: 100%;
+  }
+
+  .businessGrid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: 150px;
+  }
+
+  .gallerySliderWrapper {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .mainImageFrame {
+    order: 1;
+  }
+
+  .galleryArrow {
+    position: static;
+    transform: none;
+    display: inline-flex;
+    margin: 0 10px;
+  }
+
+  .galleryArrow:hover {
+    transform: none;
+  }
+
+
+  .seoDescription,
+  .seoContent p,
+  .productionContent p {
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .seoTitle,
+  .productionTitle {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,281 @@
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - 180px);
+    display: flex;
+    align-items: center;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ51pTMdeTvnDXINVZDniV5yUhmnZyeqIUs1vvHLPJFfQ&s=10');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 80px 40px;
+    background-attachment: fixed;
+}
+
+.overplay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 1;
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.title {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #ffffff;
+    font-size: 56px;
+    font-weight: 600;
+    line-height: 1.15;
+    margin: 0 0 24px 0;
+    letter-spacing: -0.5px;
+    width: 500px;
+}
+
+.subtitle {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #a0a0a0;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0 0 40px 0;
+    max-width: 580px;
+}
+
+.formSection {
+    background-color: #1a1a1a;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.formContainer {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+.formTitle {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    text-transform: uppercase;
+    font-family: system-ui, sans-serif;
+}
+
+.formSubtitle {
+    color: #a0a0a0;
+    font-size: 16px;
+    margin: 0 0 40px 0;
+    font-family: system-ui, sans-serif;
+}
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.inputWrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    text-align: left;
+}
+
+.phoneContainer {
+    display: flex;
+    background-color: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+    width: 100%;
+}
+
+.inputField {
+    width: 100%;
+    padding: 18px 20px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+    color: #000000;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.errorBorder {
+    border-color: #ff4a4a !important;
+}
+
+.errorMsg {
+    color: #ff4a4a;
+    font-size: 14px;
+    margin: 5px 0 0 5px;
+    font-weight: 500;
+    font-family: system-ui, sans-serif;
+}
+
+.phonePrefixContainer {
+    display: flex;
+    align-items: center;
+    padding-left: 15px;
+    gap: 5px;
+    background-color: #ffffff;
+    user-select: none;
+}
+
+.flag {
+    font-size: 20px;
+    margin-top: -5px;
+}
+
+.arrow {
+    font-size: 10px;
+    color: #666;
+    margin-right: 5px;
+}
+
+.prefix {
+    font-size: 16px;
+    color: #000000;
+    font-weight: 500;
+}
+
+.phoneInput {
+    padding-left: 8px;
+    border-radius: 0 6px 6px 0;
+}
+
+.submitBtn {
+    width: 100%;
+    max-width: 500px;
+    background-color: #ff9e00;
+    color: #000000;
+    border: none;
+    padding: 18px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, opacity 0.2s ease;
+}
+
+.submitBtn:hover {
+    background-color: #e08b00;
+}
+
+.submitBtn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.policyText {
+    color: #666666;
+    font-size: 13px;
+    margin-top: 20px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 20px;
+        min-height: auto; 
+    }
+
+    .title {
+        font-size: 38px;
+        width: 100%; 
+        max-width: 100%;
+        margin-bottom: 16px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+        max-width: 100%;
+        margin-bottom: 0;
+    }
+
+    .formSection {
+        padding: 60px 25px;
+    }
+
+    .formTitle {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .title {
+        font-size: 28px; 
+        margin-bottom: 12px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .formSection {
+        padding: 40px 15px; 
+    }
+
+    .formTitle {
+        font-size: 24px;
+        margin-bottom: 8px;
+    }
+
+    .formSubtitle {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .contactForm {
+        gap: 15px;
+    }
+
+    .inputField {
+        padding: 14px 15px;
+        font-size: 15px;
+    }
+
+    .prefix {
+        font-size: 15px;
+    }
+
+    .phonePrefixContainer {
+        padding-left: 10px;
+    }
+
+    .submitBtn {
+        padding: 14px;
+        font-size: 15px;
+    }
+
+    .errorMsg {
+        font-size: 12px;
+        margin-top: 3px;
+    }
+}
