@@ -340,7 +340,7 @@ export default function CatalogPage() {
                                             type="text"
                                             value={fullName}
                                             onChange={(e) => setFullName(e.target.value)}
-                                            placeholder='Введите Имя и Фамилию (например, Альберт Кинг)'
+                                            placeholder='Введите Имя и Фамилию (например, Ян Ким)'
                                             required
                                         />
                                     </div>
@@ -352,7 +352,7 @@ export default function CatalogPage() {
                                             type="text"
                                             value={phone}
                                             onChange={(e) => setPhone(e.target.value)}
-                                            placeholder='+998 XX XXX XX XX (например, +998888888888)'
+                                            placeholder='+998 XX XXX XX XX (например, +998123456789)'
                                             required
                                         />
                                     </div>
