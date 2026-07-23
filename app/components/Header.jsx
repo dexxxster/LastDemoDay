@@ -11,7 +11,9 @@ export default function Header() {
     return (
         <header className={styles.header}>
             <div className={styles.topRow}>
-                <div className={styles.spacer}></div>
+                <div className={styles.spacer}>
+                    <img src="https://optim.tildacdn.one/tild3630-3739-4666-b663-383037646531/-/resize/400x/-/format/webp/CoddyCamp_logo_new_3.png.webp" alt="" className={styles.academyLogoImg} />
+                </div>
 
                 <div className={styles.logoContainer}>
                     <Link href='/' className={styles.logo}>
